@@ -213,7 +213,7 @@ export default function SocialProofMosaic() {
             </h2>
             {headline && (
               <p className="text-lg text-text-secondary mt-5 max-w-lg">
-                Stratégie, shooting, publication — jusqu&apos;à{" "}
+                Stratégie, shooting, publication, jusqu&apos;à{" "}
                 <strong className="text-text-primary font-semibold">
                   {headline} de vues sur les 6 derniers mois
                 </strong>{" "}

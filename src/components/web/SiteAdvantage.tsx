@@ -145,7 +145,7 @@ export default function SiteAdvantage() {
           </h2>
           <p className="text-text-secondary max-w-2xl mx-auto text-base leading-relaxed">
             Un beau site qu&apos;on ne trouve pas ne sert à rien. Chaque site est
-            construit pour être remonté par les moteurs de recherche — et
+            construit pour être remonté par les moteurs de recherche, et
             aujourd&apos;hui aussi par les intelligences artificielles, là où vos
             futurs clients posent désormais leurs questions.
           </p>
@@ -256,7 +256,7 @@ export default function SiteAdvantage() {
 
           <p className="mt-8 text-center text-sm text-text-secondary max-w-xl mx-auto leading-relaxed">
             Moteurs de recherche, cartes, assistants vocaux et intelligences
-            artificielles : votre site est écrit pour être lu — et cité — par
+            artificielles : votre site est écrit pour être lu, et cité, par
             tous, sans exception.
           </p>
         </div>

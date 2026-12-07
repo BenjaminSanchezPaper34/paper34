@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   // Requête cible n° 1 (audit GSC 05/09/2026) : « agence web agde » /
   // « création site internet agde », page 2 → objectif page 1. Le local
   // passe devant le national dans le titre, la description et les mots-clés.
-  title: "Création de site web à Agde et dans l'Hérault — agence web",
+  title: "Création de site web à Agde et dans l'Hérault : agence web",
   description:
     "Agence web à Agde : création de sites vitrines et e-commerce pour les restaurants, commerces et loisirs d'Agde, Marseillan, Vias, Sète, Pézenas et Béziers. Rapides sur mobile, en tête sur Google, cités par ChatGPT. Devis gratuit, à partir de 800 €.",
   keywords: [

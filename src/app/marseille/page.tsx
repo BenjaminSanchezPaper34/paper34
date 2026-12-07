@@ -12,7 +12,7 @@ import JsonLdBreadcrumb from "@/components/seo/JsonLdBreadcrumb";
 const SERVICES_MARSEILLE = [
   {
     title: "Création de sites web",
-    text: "Sites vitrines, e-commerce, landing pages — design sur-mesure, responsive, optimisés pour Google.",
+    text: "Sites vitrines, e-commerce, landing pages : design sur-mesure, responsive, optimisés pour Google.",
     href: "/services/creation-site-web",
   },
   {
@@ -27,7 +27,7 @@ const SERVICES_MARSEILLE = [
   },
   {
     title: "Photo & vidéo",
-    text: "Reportages, portraits d'équipe, films d'entreprise, contenus pour les réseaux — shootés sur place.",
+    text: "Reportages, portraits d'équipe, films d'entreprise, contenus pour les réseaux, shootés sur place.",
     href: "/galeries",
   },
 ] as const;
@@ -39,7 +39,7 @@ const FAQ = [
   },
   {
     q: "Quelle zone couvrez-vous autour de Marseille ?",
-    a: "Marseille et sa métropole, Aix-en-Provence et plus largement les Bouches-du-Rhône. Pour le reste de la région, tout est possible à distance — brief, maquettes et validations se font très bien en visio.",
+    a: "Marseille et sa métropole, Aix-en-Provence et plus largement les Bouches-du-Rhône. Pour le reste de la région, tout est possible à distance : brief, maquettes et validations se font très bien en visio.",
   },
   {
     q: "Les tarifs sont-ils les mêmes qu'à Agde ?",
@@ -118,7 +118,7 @@ export default function MarseillePage() {
             <span className="gradient-text">à Marseille.</span>
           </h1>
           <p className="text-lg text-text-secondary max-w-2xl mx-auto mb-8">
-            Sites web, identité visuelle, photo, vidéo et réseaux sociaux —
+            Sites web, identité visuelle, photo, vidéo et réseaux sociaux,
             avec Nicolas, votre interlocuteur sur place dans les
             Bouches-du-Rhône, et toute la force du studio derrière chaque
             projet.
@@ -152,7 +152,7 @@ export default function MarseillePage() {
               <span className="gradient-text">pour vous</span>
             </h2>
             <p className="text-text-secondary max-w-xl mx-auto">
-              Les mêmes prestations qui font travailler le studio depuis Agde —
+              Les mêmes prestations qui font travailler le studio depuis Agde,
               désormais avec un pied-à-terre marseillais.
             </p>
           </div>
@@ -210,7 +210,7 @@ export default function MarseillePage() {
               {
                 n: "03",
                 title: "Vous validez, on livre",
-                text: "Maquettes, allers-retours et livraison — avec un seul point de contact du début à la fin, et un devis gratuit avant tout engagement.",
+                text: "Maquettes, allers-retours et livraison, avec un seul point de contact du début à la fin, et un devis gratuit avant tout engagement.",
               },
             ].map((step) => (
               <div
@@ -276,7 +276,7 @@ export default function MarseillePage() {
             <span className="gradient-text">à Marseille&nbsp;?</span>
           </h2>
           <p className="text-lg text-text-secondary mb-10">
-            Racontez-le nous — devis gratuit, rencontre sur place possible.
+            Racontez-le nous : devis gratuit, rencontre sur place possible.
           </p>
           <Link
             href="/contact"

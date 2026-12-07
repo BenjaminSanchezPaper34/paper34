@@ -95,7 +95,7 @@ export default function CreationSiteWebPage() {
             <span className="gradient-text">et sur le littoral.</span>
           </h1>
           <p className="text-lg text-text-secondary max-w-2xl mx-auto mb-8">
-            Sites vitrines, e-commerce, réservation — conçus pour les
+            Sites vitrines, e-commerce, réservation, conçus pour les
             restaurants, commerces et loisirs d&apos;Agde, Marseillan, Vias,
             Sète et Béziers. Rapides sur mobile, en tête sur Google, et cités par
             les intelligences artificielles qui répondent désormais à vos
@@ -297,7 +297,7 @@ export default function CreationSiteWebPage() {
             <span className="gradient-text">votre site&nbsp;?</span>
           </h2>
           <p className="text-lg text-text-secondary mb-10">
-            Discutons de votre projet — devis gratuit personnalisé.
+            Discutons de votre projet : devis gratuit personnalisé.
           </p>
           <Link
             href="/contact"

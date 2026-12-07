@@ -31,7 +31,7 @@ export async function generateMetadata({
   const date = formatDateFr(gallery.date);
   const description = `Photos de ${gallery.title} chez ${gallery.client}, le ${date} : ${gallery.count} photos à voir et télécharger. Reportage Paper34, photographe à Agde.`.slice(0, 160);
   return {
-    title: `${gallery.client} · ${gallery.title} — ${gallery.photos.length > 0 && gallery.photos.every((p) => p.type === "video") ? "films" : "photos"} du ${date}`,
+    title: `${gallery.client} · ${gallery.title} : ${gallery.photos.length > 0 && gallery.photos.every((p) => p.type === "video") ? "films" : "photos"} du ${date}`,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -64,12 +64,12 @@ function GalleryJsonLd({ gallery }: { gallery: Gallery }) {
       "@type": "ImageObject",
       contentUrl: assetUrl(gallery.slug, p.display),
       thumbnailUrl: assetUrl(gallery.slug, p.thumb ?? p.display),
-      name: `${gallery.client} · ${gallery.title} — photo ${i + 1}`,
+      name: `${gallery.client} · ${gallery.title}, photo ${i + 1}`,
       width: p.width,
       height: p.height,
       creator,
       creditText: "Paper34",
-      copyrightNotice: "© Paper34 — Benjamin Sanchez",
+      copyrightNotice: "© Paper34, Benjamin Sanchez",
       license: `${SITE}/mentions-legales`,
       acquireLicensePage: `${SITE}/contact`,
     }));

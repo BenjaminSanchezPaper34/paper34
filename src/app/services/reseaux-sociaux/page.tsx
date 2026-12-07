@@ -18,7 +18,7 @@ const PROCESS_STEPS = [
   {
     n: "03",
     title: "Création de contenu",
-    text: "Shootings réguliers sur place : photo, vidéo, reels. Je capture l'authentique de votre activité — produits, équipe, ambiance, événements. Le contenu local et vrai performe toujours mieux.",
+    text: "Shootings réguliers sur place : photo, vidéo, reels. Je capture l'authentique de votre activité : produits, équipe, ambiance, événements. Le contenu local et vrai performe toujours mieux.",
   },
   {
     n: "04",
@@ -113,7 +113,7 @@ export default function ReseauxSociauxPage() {
             <p className="text-text-secondary max-w-xl mx-auto">
               Stratégie, création, publication : des comptes gérés au quotidien.
               Les chiffres viennent de Meta Business Suite, les posts sont les
-              vrais derniers publiés — cliquez, tout est réel.
+              vrais derniers publiés : cliquez, tout est réel.
             </p>
           </div>
 
@@ -249,7 +249,7 @@ export default function ReseauxSociauxPage() {
             <span className="gradient-text">votre marque.</span>
           </h2>
           <p className="text-lg text-text-secondary mb-10">
-            Discutons de votre stratégie sociale — devis personnalisé sous 48h.
+            Discutons de votre stratégie sociale : devis personnalisé sous 48h.
           </p>
           <Link
             href="/contact"

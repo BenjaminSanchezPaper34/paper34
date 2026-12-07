@@ -9,7 +9,7 @@ export const FAQ_ITEMS = [
   {
     question: "Gérez-vous l'impression ou seulement la création graphique ?",
     answer:
-      "Les deux. Je conçois vos supports, je prépare les fichiers aux normes d'imprimerie (haute définition, fonds perdus, profils couleur) et je lance la fabrication chez des imprimeurs partenaires sélectionnés. Vous recevez l'objet fini, livré directement chez vous — un seul interlocuteur et un seul devis, de la création à la livraison.",
+      "Les deux. Je conçois vos supports, je prépare les fichiers aux normes d'imprimerie (haute définition, fonds perdus, profils couleur) et je lance la fabrication chez des imprimeurs partenaires sélectionnés. Vous recevez l'objet fini, livré directement chez vous : un seul interlocuteur et un seul devis, de la création à la livraison.",
   },
   {
     question: "Quels supports pouvez-vous créer et imprimer ?",

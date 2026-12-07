@@ -90,7 +90,7 @@ export default function LabScene({
           className="px-6 py-5 text-center text-[11px]"
           style={{ color: mutedColor }}
         >
-          Prototype Paper34 — bougez la souris.
+          Prototype Paper34 : bougez la souris.
         </footer>
       </div>
     </main>

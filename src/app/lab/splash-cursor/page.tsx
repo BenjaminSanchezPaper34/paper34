@@ -38,14 +38,14 @@ export default function SplashCursorLabPage() {
               dans le pixel.
             </h1>
             <p className="text-base md:text-lg text-white/70 max-w-xl mx-auto">
-              Test d&apos;un hero interactif inspiré Hitem3D — simulation de
+              Test d&apos;un hero interactif inspiré Hitem3D : simulation de
               fluide WebGL au-dessus d&apos;orbes ASCII décoratifs.
             </p>
           </div>
         </section>
 
         <footer className="px-6 py-5 text-center text-[11px] text-white/40">
-          Pure prototype — non destiné à la prod tel quel.
+          Pure prototype : non destiné à la prod tel quel.
         </footer>
       </div>
     </main>

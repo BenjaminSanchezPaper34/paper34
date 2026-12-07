@@ -30,7 +30,7 @@ export default function ConfidentialitePage() {
               Responsable du traitement
             </h2>
             <p>
-              Benjamin Sanchez (PAPER34), 2 Chemin des Dunes, 34300 Agde —{" "}
+              Benjamin Sanchez (PAPER34), 2 Chemin des Dunes, 34300 Agde,{" "}
               <a href="mailto:contact@paper34.fr" className="text-accent hover:underline">
                 contact@paper34.fr
               </a>
@@ -107,24 +107,24 @@ export default function ConfidentialitePage() {
             </p>
             <ul className="mt-4 space-y-2">
               <li>
-                <strong className="text-text-primary">Vercel Inc.</strong> (États-Unis) —
+                <strong className="text-text-primary">Vercel Inc.</strong> (États-Unis) :
                 hébergement du site et mesure d&apos;audience anonyme.
               </li>
               <li>
-                <strong className="text-text-primary">Formspree, Inc.</strong> (États-Unis) —
+                <strong className="text-text-primary">Formspree, Inc.</strong> (États-Unis) :
                 acheminement des messages envoyés depuis le formulaire de contact.
               </li>
               <li>
-                <strong className="text-text-primary">Cloudflare, Inc.</strong> (États-Unis) —
+                <strong className="text-text-primary">Cloudflare, Inc.</strong> (États-Unis) :
                 stockage des photos et vidéos des galeries.
               </li>
               <li>
-                <strong className="text-text-primary">Google Ireland Ltd.</strong> — mesure
+                <strong className="text-text-primary">Google Ireland Ltd.</strong> : mesure
                 d&apos;audience Google Analytics, uniquement si vous l&apos;avez acceptée.
               </li>
               <li>
                 <strong className="text-text-primary">Hostinger International Ltd.</strong>{" "}
-                (Lituanie) — hébergement de la messagerie contact@paper34.fr.
+                (Lituanie) : hébergement de la messagerie contact@paper34.fr.
               </li>
             </ul>
             <p className="mt-4 text-sm">
@@ -163,11 +163,11 @@ export default function ConfidentialitePage() {
             </p>
             <p className="mt-3">
               Si une photographie vous représente et que vous souhaitez son retrait, un simple
-              message suffit — elle sera dépubliée sans que vous ayez à vous justifier.
+              message suffit : elle sera dépubliée sans que vous ayez à vous justifier.
             </p>
             <p className="mt-3">
-              En cas de désaccord persistant, vous pouvez saisir la CNIL — 3 place de Fontenoy,
-              TSA 80715, 75334 Paris Cedex 07 —{" "}
+              En cas de désaccord persistant, vous pouvez saisir la CNIL : 3 place de Fontenoy,
+              TSA 80715, 75334 Paris Cedex 07,{" "}
               <a
                 href="https://www.cnil.fr"
                 target="_blank"

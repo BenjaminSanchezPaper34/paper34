@@ -9,7 +9,7 @@ export default function ChromaVhsPage() {
       titlePre="L'image, "
       highlight="dérèglée"
       titlePost="."
-      subline="Aberration chromatique RGB, scanlines CRT, distorsion lentille au curseur, tracking VHS — l'esthétique défaut de captation comme signature."
+      subline="Aberration chromatique RGB, scanlines CRT, distorsion lentille au curseur, tracking VHS : l'esthétique défaut de captation comme signature."
       background="#000"
       textColor="#fff"
       mutedColor="rgba(255,255,255,0.55)"

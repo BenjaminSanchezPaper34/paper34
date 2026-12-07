@@ -8,7 +8,7 @@ export default function SplashCmykPage() {
       titlePre="Du "
       highlight="trait"
       titlePost=" à la presse."
-      subline="Quatre encres, une seule source — splash CMJN inspiré de la séparation 4 couleurs en print."
+      subline="Quatre encres, une seule source : splash CMJN inspiré de la séparation 4 couleurs en print."
       background="#f5f1ea"
       withOrbs={false}
       colors={[

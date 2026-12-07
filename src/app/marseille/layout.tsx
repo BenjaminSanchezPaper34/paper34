@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
     title: "Paper34 Marseille | Studio graphique",
     description:
-      "Sites web, identité visuelle, photo, vidéo et réseaux sociaux — Paper34 s'installe à Marseille, avec un interlocuteur sur place.",
+      "Sites web, identité visuelle, photo, vidéo et réseaux sociaux : Paper34 s'installe à Marseille, avec un interlocuteur sur place.",
     url: "https://www.paper34.fr/marseille",
   },
 };

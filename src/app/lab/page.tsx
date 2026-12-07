@@ -20,7 +20,7 @@ const SIGNATURE: Experiment[] = [
   },
   {
     slug: "light-trails",
-    title: "Light trails — pose longue",
+    title: "Light trails : pose longue",
     description:
       "Vraie traînée lumineuse persistante + particules bokeh additives. Esthétique photo de nuit.",
     status: "Photographe",
@@ -44,7 +44,7 @@ const SIGNATURE: Experiment[] = [
   },
   {
     slug: "liquid-glass",
-    title: "Liquid Glass — réfraction du DOM",
+    title: "Liquid Glass : réfraction du DOM",
     description:
       "Lentille qui refracte VRAIMENT le contenu réel de la page (titre, dégradé, boutons) via backdrop-filter SVG. Inspiration Apple iOS 26.",
     status: "Apple-style",
@@ -52,7 +52,7 @@ const SIGNATURE: Experiment[] = [
   },
   {
     slug: "wake-trail",
-    title: "Wake trail — sillage curseur",
+    title: "Wake trail : sillage curseur",
     description:
       "Vraie trace de jet ski : Catmull-Rom + polygone à largeur variable + crête d'écume + blur soyeux. Moteur réutilisable.",
     status: "Wake",
@@ -60,7 +60,7 @@ const SIGNATURE: Experiment[] = [
   },
   {
     slug: "wake-signature",
-    title: "Wake signature — texte manuscrit",
+    title: "Wake signature : texte manuscrit",
     description:
       "Même moteur, mais le sillage suit un chemin SVG (signature, logo, écriture) au lieu du curseur. Inspiration Igaratipo.",
     status: "Wake",
@@ -154,7 +154,7 @@ export default function LabIndexPage() {
 
         <section className="mb-12">
           <h2 className="text-xs uppercase tracking-[0.2em] text-text-tertiary mb-4">
-            Moteurs signature — un par métier
+            Moteurs signature : un par métier
           </h2>
           <ul className="space-y-3">
             {SIGNATURE.map((exp) => (

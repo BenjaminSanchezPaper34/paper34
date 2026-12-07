@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   // promesse n° 1 du site (requêtes « agence web agde », « création site
   // internet agde »). Le print n'est plus un axe de référencement.
   title: {
-    default: "PAPER34 | Création de site web à Agde — studio graphique",
+    default: "PAPER34 | Création de site web à Agde, studio graphique",
     template: "%s | PAPER34",
   },
   description:

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Mentions légales",
   description:
-    "Mentions légales du site paper34.fr — éditeur, hébergeur, propriété intellectuelle. Paper34, studio graphique à Agde (Hérault).",
+    "Mentions légales du site paper34.fr : éditeur, hébergeur, propriété intellectuelle. Paper34, studio graphique à Agde (Hérault).",
   alternates: { canonical: "https://www.paper34.fr/mentions-legales" },
 };
 
@@ -59,7 +59,7 @@ export default function MentionsLegalesPage() {
             <h2 className="text-xl font-bold text-text-primary mb-3">Hébergement</h2>
             <p>
               Le site est hébergé par <strong className="text-text-primary">Vercel Inc.</strong>,
-              440 N Barranca Ave #4133, Covina, CA 91723, États-Unis —{" "}
+              440 N Barranca Ave #4133, Covina, CA 91723, États-Unis,{" "}
               <a
                 href="https://vercel.com"
                 target="_blank"
@@ -82,8 +82,8 @@ export default function MentionsLegalesPage() {
               Propriété intellectuelle
             </h2>
             <p>
-              L&apos;ensemble des contenus présents sur ce site — photographies, vidéos, textes,
-              identités visuelles, mises en page et code — est protégé par le droit d&apos;auteur.
+              L&apos;ensemble des contenus présents sur ce site (photographies, vidéos, textes,
+              identités visuelles, mises en page et code) est protégé par le droit d&apos;auteur.
               Les photographies et vidéos sont la propriété de Benjamin Sanchez, sauf mention
               contraire, et ne peuvent être reproduites, diffusées ou modifiées sans autorisation
               écrite préalable.
@@ -121,7 +121,7 @@ export default function MentionsLegalesPage() {
 
           <div>
             <h2 className="text-xl font-bold text-text-primary mb-3">Conception du site</h2>
-            <p>Site conçu et développé par PAPER34 — studio graphique à Agde.</p>
+            <p>Site conçu et développé par PAPER34 : studio graphique à Agde.</p>
           </div>
         </div>
       </div>

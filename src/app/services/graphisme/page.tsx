@@ -159,7 +159,7 @@ export default function GraphismePage() {
           <p className="text-lg text-text-secondary max-w-2xl mx-auto mb-8">
             Je ne livre pas que des fichiers : je conçois vos supports, je gère
             l&apos;impression et vous recevez l&apos;objet fini. Print, grand
-            format, textile, web et vidéo — un seul interlocuteur pour toute
+            format, textile, web et vidéo : un seul interlocuteur pour toute
             votre image.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -400,7 +400,7 @@ export default function GraphismePage() {
             <span className="gradient-text">imprimer, livrer&nbsp;?</span>
           </h2>
           <p className="text-lg text-text-secondary mb-10">
-            Décrivez-moi votre besoin — devis gratuit, création comprise.
+            Décrivez-moi votre besoin : devis gratuit, création comprise.
           </p>
           <Link
             href="/contact"

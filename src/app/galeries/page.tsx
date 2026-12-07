@@ -8,7 +8,7 @@ import Reveal from "@/components/fx/Reveal";
 const SITE = "https://www.paper34.fr";
 
 export const metadata: Metadata = {
-  title: "Galeries photo — reportages événements à Agde et Vias",
+  title: "Galeries photo : reportages événements à Agde et Vias",
   description:
     "Reportages photo Paper34 : soirées, karting, restaurants, entreprises à Agde, Vias, Bessan et Béziers. Toutes les galeries à voir et télécharger.",
   alternates: { canonical: `${SITE}/galeries` },
@@ -74,7 +74,7 @@ export default function GaleriesPage() {
                     {cover && (
                       <img
                         src={cover}
-                        alt={`${g.client} — ${g.title}`}
+                        alt={`${g.client} · ${g.title}`}
                         className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         loading="lazy"
                       />

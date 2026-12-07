@@ -14,7 +14,7 @@
 ## Services principaux
 
 - [Identité visuelle](https://www.paper34.fr/services) : création de logos, chartes graphiques, supports de marque.
-- [Graphisme & impression](https://www.paper34.fr/services/graphisme) : du logo à l'objet imprimé — conception graphique, impression chez des imprimeurs partenaires et livraison directe. Print classique (cartes de visite, flyers, dépliants, brochures, affiches, menus), grand format et signalétique (bâches, kakemonos, roll-ups, panneaux de chantier, stickers, vitrophanie, marquage véhicule), textile et objet (t-shirts, polos et vêtements de travail brodés ou floqués, casquettes, tote bags, mugs, goodies publicitaires). Un seul interlocuteur : création, fabrication, livraison.
+- [Graphisme & impression](https://www.paper34.fr/services/graphisme) : du logo à l'objet imprimé, conception graphique, impression chez des imprimeurs partenaires et livraison directe. Print classique (cartes de visite, flyers, dépliants, brochures, affiches, menus), grand format et signalétique (bâches, kakemonos, roll-ups, panneaux de chantier, stickers, vitrophanie, marquage véhicule), textile et objet (t-shirts, polos et vêtements de travail brodés ou floqués, casquettes, tote bags, mugs, goodies publicitaires). Un seul interlocuteur : création, fabrication, livraison.
 - [Création de sites web](https://www.paper34.fr/services/creation-site-web) : sites vitrines, e-commerce, landing pages, design moderne, responsive, SEO optimisé. Sites conçus pour être trouvés sur Google et Google Maps **et** cités par les moteurs de réponse IA (ChatGPT, Gemini, Perplexity, Copilot) : réponse serveur sous 0,1 seconde, conception mobile d'abord, contenu structuré et vérifiable. Réalisations : cabinet d'avocats ACTAH & Associés (Béziers), restaurants, plage privée, boulangerie, salle de sport, cabinet d'expertise comptable. Intervention partout en France.
 - [Création d'applications](https://www.paper34.fr/services/applications) : applications sur mesure pour iPhone, iPad, Apple Watch, Mac et le web (réservation, fidélité, outils métier, jeux), de la maquette à la publication sur l'App Store (fiche, captures, vidéo d'aperçu, pages d'assistance et de confidentialité, revue Apple). Design, illustrations et développement par la même personne, maintenance comprise. Réalisations : Puppy Drop, JaugeAI, WatchRoad et Ensemble.
 - [Gestion des réseaux sociaux](https://www.paper34.fr/services/reseaux-sociaux) : stratégie éditoriale, création de contenu photo/vidéo, animation de communauté, publicité sponsorisée Meta et TikTok.
@@ -60,7 +60,7 @@
 - Sète
 - Montpellier
 - Hérault (département 34)
-- **Marseille et Bouches-du-Rhône** : antenne locale avec Nicolas, collaborateur du studio sur place (rendez-vous, shootings, suivi) — voir https://www.paper34.fr/marseille
+- **Marseille et Bouches-du-Rhône** : antenne locale avec Nicolas, collaborateur du studio sur place (rendez-vous, shootings, suivi) : voir https://www.paper34.fr/marseille
 - France entière à distance (visio + email)
 
 ## Modalités

@@ -78,7 +78,7 @@ export default function WakeSignaturePage() {
           </h1>
           <p className="text-base md:text-lg text-white/70 max-w-xl mx-auto mb-8">
             Une trajectoire SVG (signature, lettre, logo) est suivie point par
-            point — chaque position laisse derrière elle un sillage à largeur
+            point : chaque position laisse derrière elle un sillage à largeur
             variable, comme une vraie trace dans l&apos;eau.
           </p>
 
@@ -102,7 +102,7 @@ export default function WakeSignaturePage() {
         </section>
 
         <footer className="px-6 py-5 text-center text-[11px] text-white/40">
-          Prototype Paper34 — moteur partagé avec /lab/wake-trail.
+          Prototype Paper34 : moteur partagé avec /lab/wake-trail.
         </footer>
       </div>
     </main>

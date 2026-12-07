@@ -51,7 +51,7 @@ export const MANAGED_ACCOUNTS: ManagedAccount[] = [
     handle: "chiringuitovias",
     category: "Plage privée · Vias",
     description:
-      "Affiches des soirées, photos et reels shootés sur place, stories, couverture des concerts — le compte vit au rythme des saisons.",
+      "Affiches des soirées, photos et reels shootés sur place, stories, couverture des concerts : le compte vit au rythme des saisons.",
     facebook: "https://www.facebook.com/chiringuitovias/",
     tiktok: "https://www.tiktok.com/@chiringuitovias",
     stats: {

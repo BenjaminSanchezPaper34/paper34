@@ -24,7 +24,7 @@ export const FAQ_ITEMS = [
     question:
       "Mon site sera-t-il visible sur ChatGPT, Gemini et les autres IA ?",
     answer:
-      "Oui. De plus en plus de clients ne tapent plus leur recherche sur Google : ils la posent à ChatGPT, Gemini, Perplexity ou Copilot, qui répondent en citant des sites. Chaque site que je livre est conçu pour faire partie des sources citées — information claire, vérifiable et accessible à ces moteurs de réponse — en plus du référencement Google classique. Cette optimisation est comprise dans le prix, ce n'est pas une option.",
+      "Oui. De plus en plus de clients ne tapent plus leur recherche sur Google : ils la posent à ChatGPT, Gemini, Perplexity ou Copilot, qui répondent en citant des sites. Chaque site que je livre est conçu pour faire partie des sources citées : information claire, vérifiable et accessible à ces moteurs de réponse : en plus du référencement Google classique. Cette optimisation est comprise dans le prix, ce n'est pas une option.",
   },
   {
     question: "Mon site sera-t-il rapide à charger ?",

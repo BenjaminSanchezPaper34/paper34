@@ -8,7 +8,7 @@ export default function SplashCinemaPage() {
       titlePre="L'image, "
       highlight="étalonnée"
       titlePost="."
-      subline="Teal & orange — la palette signature du cinéma. Volutes plus turbulentes, comme de la fumée colorée."
+      subline="Teal & orange : la palette signature du cinéma. Volutes plus turbulentes, comme de la fumée colorée."
       background="#06080d"
       withOrbs={false}
       colors={[

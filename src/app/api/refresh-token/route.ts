@@ -86,7 +86,7 @@ export async function GET(request: Request) {
     // Si pas de Vercel API token, retourne le nouveau token pour mise à jour manuelle
     return NextResponse.json({
       success: true,
-      message: "Token rafraîchi — mets à jour manuellement dans Vercel",
+      message: "Token rafraîchi : mets à jour manuellement dans Vercel",
       new_token: data.access_token,
       expires_in: data.expires_in,
     });

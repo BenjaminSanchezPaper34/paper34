@@ -101,9 +101,9 @@ export default function PhoneMockup({ account, tilt = "none" }: Props) {
               {/* Stats (réelles si fournies) */}
               <div className="flex justify-around px-3 pb-3 text-center">
                 {[
-                  { v: account.stats?.posts ?? "—", l: "publi." },
-                  { v: account.stats?.followers ?? "—", l: "abonnés" },
-                  { v: account.stats?.following ?? "—", l: "suivis" },
+                  { v: account.stats?.posts ?? "–", l: "publi." },
+                  { v: account.stats?.followers ?? "–", l: "abonnés" },
+                  { v: account.stats?.following ?? "–", l: "suivis" },
                 ].map((s) => (
                   <div key={s.l}>
                     <p className="text-xs font-bold">{s.v}</p>

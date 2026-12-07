@@ -188,7 +188,7 @@ export default function LiquidGlassPage() {
         </section>
 
         <footer className="px-6 py-5 text-center text-[11px] text-white/40">
-          Prototype Paper34 — la lentille est un{" "}
+          Prototype Paper34 : la lentille est un{" "}
           <code className="text-white/60">backdrop-filter</code> SVG, pas une
           simulation.
         </footer>

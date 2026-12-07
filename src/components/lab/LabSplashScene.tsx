@@ -99,7 +99,7 @@ export default function LabSplashScene({
         </section>
 
         <footer className="px-6 py-5 text-center text-[11px] text-white/40">
-          Prototype Paper34 — bougez la souris.
+          Prototype Paper34 : bougez la souris.
         </footer>
       </div>
     </main>
