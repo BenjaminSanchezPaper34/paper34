@@ -182,7 +182,7 @@ export const TESTIMONIALS = [
   {
     name: "Jean-Marc Zenon",
     role: "Client",
-    text: "Ce que j\u2019admire dans ton travail, ce n\u2019est pas seulement la qualit\u00e9 irr\u00e9prochable de tes prises de vues \u2014 c\u2019est ce regard que tu poses sur les gens.",
+    text: "Ce que j\u2019admire dans ton travail, ce n\u2019est pas seulement la qualit\u00e9 irr\u00e9prochable de tes prises de vues, c\u2019est ce regard que tu poses sur les gens.",
     rating: 5,
   },
   {

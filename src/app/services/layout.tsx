@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
     title: "Nos services | PAPER34 Studio graphique \u00e0 Agde",
     description:
-      "Identit\u00e9 visuelle, print, digital, vid\u00e9o, photo \u2014 tous vos besoins en communication au m\u00eame endroit.",
+      "Identit\u00e9 visuelle, print, digital, vid\u00e9o, photo : tous vos besoins en communication au m\u00eame endroit.",
     url: "https://www.paper34.fr/services",
   },
 };

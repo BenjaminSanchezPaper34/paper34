@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
     title: "Portfolio | PAPER34 Studio graphique \u00e0 Agde",
     description:
-      "Logos, chartes graphiques, supports print, sites web, vid\u00e9os \u2014 d\u00e9couvrez nos r\u00e9alisations.",
+      "Logos, chartes graphiques, supports print, sites web, vid\u00e9os : d\u00e9couvrez nos r\u00e9alisations.",
     url: "https://www.paper34.fr/portfolio",
   },
 };
