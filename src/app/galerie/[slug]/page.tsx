@@ -141,7 +141,9 @@ export default async function GaleriePage({
   // enchaîner sans repasser par le menu.
   const all = getGallerySlugs()
     .map((s) => getGallery(s))
-    .filter((g): g is Gallery => g !== null)
+    // Les galeries privées n'apparaissent jamais dans l'enchaînement
+    // (et une galerie privée n'envoie vers aucune autre).
+    .filter((g): g is Gallery => g !== null && !g.private)
     .sort((a, b) => b.date.localeCompare(a.date));
   const pos = all.findIndex((g) => g.slug === gallery.slug);
   const prev = pos > 0 ? all[pos - 1] : null;

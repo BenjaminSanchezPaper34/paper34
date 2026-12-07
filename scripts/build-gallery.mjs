@@ -78,21 +78,20 @@ function fileNum(name) {
 // ─── Config des galeries à construire ──────────────────────────────
 const GALLERIES = [
   {
-    slug: "megakart-100-tours-decembre",
-    title: "100 tours",
-    client: "Megakart",
-    date: "2026-12-06",
-    src: "partage photos/MEGAKART - VIAS/5-07I12I26-100TOURS",
+    slug: "anniversaire-80-ans-e1b398",
+    title: "80 ans",
+    client: "Anniversaire",
+    date: "2026-09-20",
+    src: "/Volumes/NVME/dossier sans titre",
+    private: true,
+    sort: "name",
     intro:
-      "\u{1F44B} Tap sur une photo pour la t\u00e9l\u00e9charger\n" +
-      "\u2764\uFE0F N'h\u00e9sitez pas \u00e0 nous mentionner sur vos r\u00e9seaux \u2764\uFE0F\n\n" +
-      "\u{1F3CE}\uFE0F Les 100 tours \u00b7 6 d\u00e9cembre 2026 \u00b7 Vias-Plage\n" +
-      "\u{1F3C1} @karting_megakart\n" +
-      "\u{1F4F8} @benjaminsanchez_paper34",
+      "\u{1F44B} Tap sur une photo pour la t\u00e9l\u00e9charger\n\n" +
+      "\u{1F382} 80 ans \u00b7 20 septembre 2026",
     exclude: [],
   },
   // Galeries pr\u00e9c\u00e9dentes \u2014 d\u00e9j\u00e0 construites et sur R2, NE PAS rebuild :
-  // megakart-100-tours (18/10) \u00b7 megakart-course-enfants (11/10) \u00b7 chiringuito-closing (27/09, + @clementgautier.photo) \u00b7 midicapthau-en-mer (02/09) \u00b7 megakart-lorik (28/08) \u00b7 scenes-doc-impromptu (23/08) \u00b7 guinguette-st-laurent (11/08)
+  // megakart-100-tours-decembre (06/12) \u00b7 megakart-100-tours (18/10) \u00b7 megakart-course-enfants (11/10) \u00b7 chiringuito-closing (27/09, + @clementgautier.photo) \u00b7 midicapthau-en-mer (02/09) \u00b7 megakart-lorik (28/08) \u00b7 scenes-doc-impromptu (23/08) \u00b7 guinguette-st-laurent (11/08)
   // actah-associes (09/07, cover 5 = A7V-5, + film-cabinet ajout\u00e9 \u00e0 la main)
   // aperol (24/07) \u00b7 reggaeton (11/07, cover 90)
   // coachella (21/06, exclude 7507647, cover 126) \u00b7 opening (06/06, cover 106)
@@ -124,13 +123,20 @@ async function buildGallery(g) {
   // (A7V-100 viendrait avant A7V-2) : on prend le DERNIER groupe de chiffres
   // du nom (le préfixe « A7V » contient déjà un 7).
   const excludeNums = new Set(g.exclude || []);
-  const allSrc = readdirSync(g.src).filter((f) =>
-    SOURCE_EXT.has(extname(f).toLowerCase())
+  // "._xxx" = fichiers fantômes macOS sur disque exFAT : à ignorer
+  const allSrc = readdirSync(g.src).filter(
+    (f) => !f.startsWith("._") && SOURCE_EXT.has(extname(f).toLowerCase())
   );
   const excludedNames = allSrc.filter((f) => excludeNums.has(fileNum(f)));
   const files = allSrc
     .filter((f) => !excludeNums.has(fileNum(f)))
-    .sort((a, b) => fileNum(a) - fileNum(b));
+    // sort: "name" quand le compteur de l'appareil a bouclé (9999 → 0001)
+    // et que les fichiers sont déjà numérotés dans l'ordre (001, 002…)
+    .sort((a, b) =>
+      g.sort === "name"
+        ? a.trim().localeCompare(b.trim(), "fr", { numeric: true })
+        : fileNum(a) - fileNum(b)
+    );
 
   if (files.length === 0) {
     console.warn(`⚠️  Aucune photo trouvée dans ${g.src}`);
