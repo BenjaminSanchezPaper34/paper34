@@ -5,14 +5,16 @@
       "schedule": "0 9 1,15 * *"
     }
   ],
-  "rewrites": [
+  "redirects": [
     {
       "source": "/FLASHCODE/LEGALION",
-      "destination": "/FLASHCODE/LEGALION/index.html"
+      "destination": "https://legalion-sanary.fr/",
+      "permanent": true
     },
     {
-      "source": "/FLASHCODE/LEGALION/",
-      "destination": "/FLASHCODE/LEGALION/index.html"
+      "source": "/FLASHCODE/LEGALION/:path*",
+      "destination": "https://legalion-sanary.fr/:path*",
+      "permanent": true
     }
   ]
 }
