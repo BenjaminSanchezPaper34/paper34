@@ -27,8 +27,8 @@ function formatDateFr(iso: string): string {
 export default function GaleriesPage() {
   const galleries = getGallerySlugs()
     .map((slug) => getGallery(slug))
-    // Galeries privées (famille, mariage) : accessibles par lien seulement
-    .filter((g): g is NonNullable<typeof g> => g !== null && !g.private)
+    // Galeries `unlisted` (famille) : accessibles par lien seulement
+    .filter((g): g is NonNullable<typeof g> => g !== null && !g.unlisted)
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 
   return (

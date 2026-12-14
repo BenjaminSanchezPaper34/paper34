@@ -5,6 +5,7 @@
   "date": "2026-09-20",
   "intro": "👋 Tap sur une photo pour la télécharger\n\n🎂 80 ans · 20 septembre 2026",
   "private": true,
+  "unlisted": true,
   "count": 797,
   "totalOriginalBytes": 618292739,
   "photos": [

@@ -84,6 +84,7 @@ const GALLERIES = [
     date: "2026-09-20",
     src: "/Volumes/NVME/dossier sans titre",
     private: true,
+    unlisted: true,
     sort: "name",
     intro:
       "\u{1F44B} Tap sur une photo pour la t\u00e9l\u00e9charger\n\n" +
@@ -231,6 +232,8 @@ async function buildGallery(g) {
     ...(g.cover && photos[g.cover - 1] ? { cover: photos[g.cover - 1].id } : {}),
     // Hors Google (mariage, mineurs reconnaissables) : noindex + absente du sitemap
     ...(g.private ? { private: true } : {}),
+    // Lien seulement : absente de /galeries et de l'enchaînement
+    ...(g.unlisted ? { unlisted: true } : {}),
     ...(excludedNames.length ? { excluded: excludedNames } : {}),
     count: photos.length,
     totalOriginalBytes: photos.reduce((s, p) => s + p.originalBytes, 0),

@@ -40,6 +40,10 @@ export type Gallery = {
   /** true = galerie hors Google (mariage, mineurs reconnaissables…) :
    *  page en noindex et absente du sitemap. Par défaut : indexée. */
   private?: boolean;
+  /** true = accessible par lien seulement (anniversaire, famille) : absente de
+   *  /galeries et de l'enchaînement précédente / suivante. À combiner avec
+   *  `private`. Une galerie seulement `private` reste listée sur /galeries. */
+  unlisted?: boolean;
   /** ID de la photo de couverture pour /galeries (sinon la première). */
   cover?: string;
   /** Thème du bloc d'accroche en fin de galerie ("mariage" | "entreprise").
