@@ -95,6 +95,20 @@ export const WEB_PROJECTS: WebProject[] = [
       { label: "Faites défiler la carte", y: 85, x: 5 },
     ],
   },
+  {
+    // Le site complet est listé plus haut ; ici, directement la carte du QR code
+    name: "Chiringuito, la carte",
+    url: "https://www.chiringuito-vias.fr/carte/",
+    category: "Carte digitale",
+    description: "Menu à consulter sur smartphone via QR code, restaurant de plage à Vias-Plage",
+    device: "phone",
+    // Repères mesurés le 15/12/2026 sur la carte affichée à 387 x 838
+    tour: [
+      { label: "Midi, après-midi ou boissons", y: 23, x: 36 },
+      { label: "Parcourez les catégories", y: 30, x: 3 },
+      { label: "Faites défiler la carte", y: 68, x: 5 },
+    ],
+  },
 ];
 
 /**
