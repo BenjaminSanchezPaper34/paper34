@@ -4,13 +4,9 @@ import { WEB_PROJECTS } from "@/lib/web-projects";
 
 // Références réelles, essayables dans l'iPhone sur ordinateur : la carte du Galion
 // (Sanary-sur-Mer), celle du Chiringuito (Vias-Plage) et celle d'O Soleil (Marseillan).
-const cartes = [
-  { nom: "Le Galion", lieu: "Brasserie, Sanary-sur-Mer" },
-  { nom: "Chiringuito, la carte", lieu: "Restaurant de plage, Vias-Plage" },
-  { nom: "O Soleil, la carte", lieu: "Brasserie, port de Marseillan" },
-].flatMap(({ nom, lieu }) => {
+const cartes = ["Le Galion", "Chiringuito, la carte", "O Soleil, la carte"].flatMap((nom) => {
   const project = WEB_PROJECTS.find((p) => p.name === nom);
-  return project ? [{ project, lieu }] : [];
+  return project ? [project] : [];
 });
 
 export default function MenuDigitalPage() {
@@ -25,16 +21,10 @@ export default function MenuDigitalPage() {
         cartes.length > 0 && (
           <div>
             <div className="mx-auto grid max-w-4xl gap-12 sm:grid-cols-2 sm:gap-10 lg:grid-cols-3">
-              {cartes.map(({ project, lieu }) => (
-                <figure key={project.name} className="mx-auto w-full max-w-xs">
+              {cartes.map((project) => (
+                <div key={project.name} className="mx-auto w-full max-w-xs">
                   <PhoneMockup project={project} />
-                  <figcaption className="mt-4 text-center">
-                    <span className="block text-base font-semibold text-text-primary">
-                      {project.name.replace(", la carte", "")}
-                    </span>
-                    <span className="block text-sm text-text-tertiary">{lieu}</span>
-                  </figcaption>
-                </figure>
+                </div>
               ))}
             </div>
             <p className="mt-8 text-center text-sm text-text-tertiary">
