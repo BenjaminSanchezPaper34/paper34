@@ -109,6 +109,19 @@ export const WEB_PROJECTS: WebProject[] = [
       { label: "Faites défiler la carte", y: 68, x: 5 },
     ],
   },
+  {
+    // Le site complet est listé plus haut ; ici, directement la carte du QR code
+    name: "O Soleil, la carte",
+    url: "https://www.osoleil-marseillan.fr/carte.html",
+    category: "Carte digitale",
+    description: "Menu à consulter sur smartphone via QR code, brasserie sur le port de Marseillan",
+    device: "phone",
+    // Repères mesurés le 15/12/2026 sur la carte affichée à 387 x 838
+    tour: [
+      { label: "Parcourez les catégories", y: 32, x: 4 },
+      { label: "Faites défiler la carte", y: 60, x: 5 },
+    ],
+  },
 ];
 
 /**

@@ -2,8 +2,16 @@ import ServiceLanding from "@/components/services/ServiceLanding";
 import PhoneMockup from "@/components/web-portfolio/PhoneMockup";
 import { WEB_PROJECTS } from "@/lib/web-projects";
 
-// Référence réelle : la carte du Galion (Sanary-sur-Mer), essayable dans l'iPhone sur ordinateur.
-const galion = WEB_PROJECTS.find((p) => p.name === "Le Galion");
+// Références réelles, essayables dans l'iPhone sur ordinateur : la carte du Galion
+// (Sanary-sur-Mer), celle du Chiringuito (Vias-Plage) et celle d'O Soleil (Marseillan).
+const cartes = [
+  { nom: "Le Galion", lieu: "Brasserie, Sanary-sur-Mer" },
+  { nom: "Chiringuito, la carte", lieu: "Restaurant de plage, Vias-Plage" },
+  { nom: "O Soleil, la carte", lieu: "Brasserie, port de Marseillan" },
+].flatMap(({ nom, lieu }) => {
+  const project = WEB_PROJECTS.find((p) => p.name === nom);
+  return project ? [{ project, lieu }] : [];
+});
 
 export default function MenuDigitalPage() {
   return (
@@ -14,11 +22,23 @@ export default function MenuDigitalPage() {
       titreAccent="dans la poche de vos clients."
       chapo="Un QR code sur la table, et la carte s'ouvre sur le téléphone : lisible, en plusieurs langues, à jour à la minute près. Pas d'appli à installer, pas de PDF à zoomer."
       demo={
-        galion && (
-          <div className="mx-auto max-w-xs">
-            <PhoneMockup project={galion} />
-            <p className="mt-6 text-center text-sm text-text-tertiary">
-              Cliquez sur le téléphone pour essayer la carte du Galion, comme vos clients.
+        cartes.length > 0 && (
+          <div>
+            <div className="mx-auto grid max-w-4xl gap-12 sm:grid-cols-2 sm:gap-10 lg:grid-cols-3">
+              {cartes.map(({ project, lieu }) => (
+                <figure key={project.name} className="mx-auto w-full max-w-xs">
+                  <PhoneMockup project={project} />
+                  <figcaption className="mt-4 text-center">
+                    <span className="block text-base font-semibold text-text-primary">
+                      {project.name.replace(", la carte", "")}
+                    </span>
+                    <span className="block text-sm text-text-tertiary">{lieu}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className="mt-8 text-center text-sm text-text-tertiary">
+              Cliquez sur un téléphone pour essayer la carte, comme vos clients.
             </p>
           </div>
         )
