@@ -275,7 +275,7 @@ export const DOC_APPS: DocApp[] = [
         questions: [
           { title: "Comment jouer ?", text: "Tourne l'iPhone à l'horizontale. Le pavé de gauche fait avancer ; les boutons de droite servent à frapper, sauter et lancer le coup spécial quand la jauge est pleine. Une manette de jeu (Xbox, PlayStation) se branche en Bluetooth et remplace les boutons à l'écran." },
           { title: "Jouer sur la télé", text: "Branche l'iPhone à la télé (câble ou AirPlay) : l'image passe en 16:9 sur la télé. Une manette rend le jeu plus confortable." },
-          { title: "Passer un film", text: "Avec une manette, maintiens le bouton A trois secondes pendant un film pour le passer." },
+          { title: "Passer un film", text: "Pendant un film, maintiens trois secondes le bandeau « Maintiens pour passer », ou le bouton A de la manette." },
           { title: "Le jeu est lent ou le son coupe", text: "Ferme les autres apps ouvertes, puis relance le jeu. Si le souci persiste, écris-moi en indiquant ton modèle d'iPhone." },
         ],
       },
@@ -284,7 +284,7 @@ export const DOC_APPS: DocApp[] = [
         questions: [
           { title: "How do I play?", text: "The game is in French. Turn the iPhone sideways. The left pad moves; the buttons on the right punch, jump and launch the special move when the gauge is full. A game controller (Xbox, PlayStation) connects over Bluetooth and replaces the on-screen buttons." },
           { title: "Playing on the TV", text: "Connect the iPhone to the TV (cable or AirPlay): the picture switches to 16:9 on the TV. A controller makes the game more comfortable." },
-          { title: "Skipping a film", text: "With a controller, hold the A button for three seconds during a film to skip it." },
+          { title: "Skipping a film", text: "During a film, hold the \"Maintiens pour passer\" (hold to skip) banner for three seconds, or the controller's A button." },
           { title: "The game is slow or the sound cuts out", text: "Close the other open apps, then restart the game. If it keeps happening, write to me with your iPhone model." },
         ],
       },
