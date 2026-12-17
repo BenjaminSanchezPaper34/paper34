@@ -254,6 +254,65 @@ export const DOC_APPS: DocApp[] = [
       },
     },
   },
+  {
+    // Family Fight (17/12/2026) : jeu familial en distribution non répertoriée sur l'App Store (lien direct seulement).
+    // Pages hors index ; icône neutre (décor du Grau), aucun visage sur le site.
+    slug: "family-fight",
+    feedbackKey: "familyfight",
+    name: "Family Fight",
+    icon: "/apps/family-fight/icone.webp",
+    color: "#F2C14E",
+    onColor: "#1A1205",
+    showcase: false,
+    noindex: true,
+    phrase: {
+      fr: "Un jeu de baston en famille sur le front de mer, au Grau d'Agde. Sur iPhone.",
+      en: "A family beat 'em up on the seafront of Le Grau d'Agde. On iPhone.",
+    },
+    support: {
+      fr: {
+        intro: "Je lis chaque message et je réponds en général sous quelques jours. Pour un bug, dites-moi sur quel iPhone il s'est produit.",
+        questions: [
+          { title: "Comment jouer ?", text: "Tourne l'iPhone à l'horizontale. Le pavé de gauche fait avancer ; les boutons de droite servent à frapper, sauter et lancer le coup spécial quand la jauge est pleine. Une manette de jeu (Xbox, PlayStation) se branche en Bluetooth et remplace les boutons à l'écran." },
+          { title: "Jouer sur la télé", text: "Branche l'iPhone à la télé (câble ou AirPlay) : l'image passe en 16:9 sur la télé. Une manette rend le jeu plus confortable." },
+          { title: "Passer un film", text: "Avec une manette, maintiens le bouton A trois secondes pendant un film pour le passer." },
+          { title: "Le jeu est lent ou le son coupe", text: "Ferme les autres apps ouvertes, puis relance le jeu. Si le souci persiste, écris-moi en indiquant ton modèle d'iPhone." },
+        ],
+      },
+      en: {
+        intro: "I read every message and usually reply within a few days. For a bug, tell me which iPhone it happened on.",
+        questions: [
+          { title: "How do I play?", text: "The game is in French. Turn the iPhone sideways. The left pad moves; the buttons on the right punch, jump and launch the special move when the gauge is full. A game controller (Xbox, PlayStation) connects over Bluetooth and replaces the on-screen buttons." },
+          { title: "Playing on the TV", text: "Connect the iPhone to the TV (cable or AirPlay): the picture switches to 16:9 on the TV. A controller makes the game more comfortable." },
+          { title: "Skipping a film", text: "With a controller, hold the A button for three seconds during a film to skip it." },
+          { title: "The game is slow or the sound cuts out", text: "Close the other open apps, then restart the game. If it keeps happening, write to me with your iPhone model." },
+        ],
+      },
+    },
+    privacy: {
+      updated: { fr: "17 décembre 2026", en: "17 December 2026" },
+      fr: {
+        intro: "Family Fight est un jeu pour iPhone édité par Benjamin Sanchez (Paper34). Le jeu ne collecte, ne transmet et ne vend aucune donnée personnelle. Seul un message que vous m'écrivez vous-même depuis la page d'assistance me parvient.",
+        sections: [
+          { title: "Rien n'est collecté par le jeu", text: "Le jeu ne contient ni publicité, ni outil de mesure d'audience, ni pistage, ni achat, ni compte à créer. Tout le jeu est dans l'app : il fonctionne sans connexion et ne se connecte à aucun serveur." },
+          { title: "Rien n'est enregistré", text: "Le jeu ne garde ni score, ni progression, ni réglage d'une partie à l'autre. Supprimer l'app ne fait rien perdre." },
+          { title: "Manette et télé", text: "Une manette Bluetooth et l'affichage sur une télé passent par les réglages de l'iPhone. Le jeu ne reçoit que les boutons appuyés, rien d'autre." },
+          webForm("fr"),
+          rights("fr"),
+        ],
+      },
+      en: {
+        intro: "Family Fight is an iPhone game published by Benjamin Sanchez (Paper34). The game does not collect, send or sell any personal data. Only a message you choose to write to me from the support page reaches me.",
+        sections: [
+          { title: "The game collects nothing", text: "The game has no ads, no analytics, no tracking, no purchases and no account to create. The whole game is inside the app: it works offline and connects to no server." },
+          { title: "Nothing is saved", text: "The game keeps no score, progress or setting from one game to the next. Deleting the app loses nothing." },
+          { title: "Controller and TV", text: "A Bluetooth controller and TV output go through the iPhone's settings. The game only receives the buttons pressed, nothing else." },
+          webForm("en"),
+          rights("en"),
+        ],
+      },
+    },
+  },
 ];
 
 export function getDocApp(slug: string): DocApp | undefined {
