@@ -22,6 +22,8 @@ APPS = [
      "apps/jaugeai/capture-2-iphone.webp", None),
     ("watchroad", "WatchRoad", "Trois minutes de route,\ndes zombies sur le capot.", "Apple Watch",
      "apps/watchroad/montre-1-portes.webp", None),
+    ("family-fight", "Family Story Saga", "Quatre cousins contre les Rico,\nau Grau d'Agde.", "iPhone",
+     "apps/family-fight/affiche-ricos.webp", (0.08, 0.08)),
 ]
 
 

@@ -255,16 +255,16 @@ export const DOC_APPS: DocApp[] = [
     },
   },
   {
-    // Family Fight (17/12/2026) : jeu familial en distribution non répertoriée sur l'App Store (lien direct seulement).
-    // Pages hors index ; icône neutre (décor du Grau), aucun visage sur le site.
+    // Family Story Saga (« Family Fight » à l'écran titre). Publique sur l'App Store et sur le site depuis le 19/12/2026
+    // (décision de Benjamin). Adresse déclarée chez Apple : ne pas la changer. Aucun visage ni prénom d'enfant.
     slug: "family-fight",
     feedbackKey: "familyfight",
-    name: "Family Fight",
+    name: "Family Story Saga",
     icon: "/apps/family-fight/icone.webp",
     color: "#F2C14E",
     onColor: "#1A1205",
-    showcase: false,
-    noindex: true,
+    showcase: true,
+    storeUrl: "https://apps.apple.com/app/id6848548332",
     phrase: {
       fr: "Un jeu de baston en famille sur le front de mer, au Grau d'Agde. Sur iPhone.",
       en: "A family beat 'em up on the seafront of Le Grau d'Agde. On iPhone.",
@@ -290,9 +290,9 @@ export const DOC_APPS: DocApp[] = [
       },
     },
     privacy: {
-      updated: { fr: "17 décembre 2026", en: "17 December 2026" },
+      updated: { fr: "19 décembre 2026", en: "19 December 2026" },
       fr: {
-        intro: "Family Fight est un jeu pour iPhone édité par Benjamin Sanchez (Paper34). Le jeu ne collecte, ne transmet et ne vend aucune donnée personnelle. Seul un message que vous m'écrivez vous-même depuis la page d'assistance me parvient.",
+        intro: "Family Story Saga (« Family Fight » à l'écran titre) est un jeu pour iPhone édité par Benjamin Sanchez (Paper34). Le jeu ne collecte, ne transmet et ne vend aucune donnée personnelle. Seul un message que vous m'écrivez vous-même depuis la page d'assistance me parvient.",
         sections: [
           { title: "Rien n'est collecté par le jeu", text: "Le jeu ne contient ni publicité, ni outil de mesure d'audience, ni pistage, ni achat, ni compte à créer. Tout le jeu est dans l'app : il fonctionne sans connexion et ne se connecte à aucun serveur." },
           { title: "Rien n'est enregistré", text: "Le jeu ne garde ni score, ni progression, ni réglage d'une partie à l'autre. Supprimer l'app ne fait rien perdre." },
@@ -302,7 +302,7 @@ export const DOC_APPS: DocApp[] = [
         ],
       },
       en: {
-        intro: "Family Fight is an iPhone game published by Benjamin Sanchez (Paper34). The game does not collect, send or sell any personal data. Only a message you choose to write to me from the support page reaches me.",
+        intro: "Family Story Saga (\"Family Fight\" on the title screen) is an iPhone game published by Benjamin Sanchez (Paper34). The game does not collect, send or sell any personal data. Only a message you choose to write to me from the support page reaches me.",
         sections: [
           { title: "The game collects nothing", text: "The game has no ads, no analytics, no tracking, no purchases and no account to create. The whole game is inside the app: it works offline and connects to no server." },
           { title: "Nothing is saved", text: "The game keeps no score, progress or setting from one game to the next. Deleting the app loses nothing." },

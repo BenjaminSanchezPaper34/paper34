@@ -55,7 +55,7 @@ const CAS_USAGE = [
 const FAQ = [
   {
     q: "Pouvez-vous publier mon application sur l'App Store ?",
-    a: "Oui, je m'occupe de tout le parcours : compte développeur, fiche App Store (textes, captures, vidéo d'aperçu), pages d'assistance et de confidentialité exigées par Apple, envoi en revue et corrections demandées. Puppy Drop, JaugeAI et WatchRoad sont passées par là.",
+    a: "Oui, je m'occupe de tout le parcours : compte développeur, fiche App Store (textes, captures, vidéo d'aperçu), pages d'assistance et de confidentialité exigées par Apple, envoi en revue et corrections demandées. Puppy Drop, JaugeAI, WatchRoad et Family Story Saga sont passées par là.",
   },
   {
     q: "iPhone, iPad, Apple Watch ou Mac ?",

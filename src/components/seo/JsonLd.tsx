@@ -113,7 +113,7 @@ export default function JsonLd() {
           name: "Cr\u00e9ation d'applications iPhone, Apple Watch, Mac et web",
           serviceType: "D\u00e9veloppement d'applications",
           url: "https://www.paper34.fr/services/applications",
-          description: "Applications sur mesure, de la maquette \u00e0 la publication sur l'App Store. R\u00e9alisations : Puppy Drop (jeu iPhone, iPad, Apple Watch) JaugeAI (Mac, iPhone, Apple Watch), WatchRoad (jeu Apple Watch) et Ensemble (iPhone, iPad).",
+          description: "Applications sur mesure, de la maquette \u00e0 la publication sur l'App Store. R\u00e9alisations : Puppy Drop (jeu iPhone, iPad, Apple Watch) JaugeAI (Mac, iPhone, Apple Watch), WatchRoad (jeu Apple Watch), Ensemble (iPhone, iPad) et Family Story Saga (jeu iPhone).",
           areaServed: { "@type": "Country", name: "France" },
         },
       },

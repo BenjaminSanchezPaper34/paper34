@@ -83,6 +83,8 @@ Non vérifié / à décider : …
 
 ## Règles à tenir
 
+- **Family Story Saga : jamais de visage ni de prénom d'enfant** sur le site (héros inspirés d'enfants réels). Les
+  captures de l'App Store se recadrent sur les Rico et le décor. `screenshotsLayout: "scenes"` pour un jeu à l'horizontale.
 - **Les URL d'une app publiée ne changent plus** : Apple les affiche sur la fiche et les relit à chaque revue.
 - Adresse de contact : `CONTACT_INFO.email` (jamais une adresse en dur).
 - Charte du site inchangée (DESIGN.md) : pas de nouvelle couleur ni de nouvelle police pour une app.
@@ -97,3 +99,4 @@ Non vérifié / à décider : …
 | WatchRoad  | 2026-11-17     | 2026-11-17                 | à la sortie    |
 | Ensemble   | (site propre)  | ensembledays.app           | à la sortie    |
 | JaugeAI    | (site propre)  | jaugeai.com                | 2026-11-17     |
+| Family Story Saga (`family-fight`) | 2026-12-19 | 2026-12-17 (assistance, confidentialité) | 2026-12-19 |

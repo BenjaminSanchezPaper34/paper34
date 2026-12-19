@@ -124,7 +124,37 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
         </div>
       </section>
 
-      {app.screenshotsLayout === "devices" ? (
+      {app.screenshotsLayout === "scenes" ? (
+        <section className="pb-20 md:pb-28 bg-bg-primary" aria-label="Captures d'écran">
+          {/* Jeu à l'horizontale : l'iPhone encadré en grand, puis les scènes (défilement latéral sur mobile). */}
+          <div className="mx-auto max-w-5xl">
+            {app.screenshots.slice(0, 1).map((s) => (
+              <img
+                key={s.src}
+                src={s.src}
+                alt={s.alt}
+                width={s.width}
+                height={s.height}
+                className="w-full h-auto px-6 lg:px-8 mb-8 md:mb-12"
+              />
+            ))}
+            <ul className="flex gap-4 overflow-x-auto snap-x snap-mandatory px-6 lg:px-8 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-3 md:gap-6 md:overflow-visible">
+              {app.screenshots.slice(1).map((s) => (
+                <li key={s.src} className="snap-center shrink-0 w-[78vw] max-w-[420px] md:w-auto md:max-w-none">
+                  <img
+                    src={s.src}
+                    alt={s.alt}
+                    width={s.width}
+                    height={s.height}
+                    loading="lazy"
+                    className="w-full h-auto rounded-2xl"
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : app.screenshotsLayout === "devices" ? (
         <section className="pb-20 md:pb-28 bg-bg-primary" aria-label="Captures d'écran">
           {/* Visuels déjà encadrés (Mac, iPhone, montre) : même hauteur. Mobile : défilement latéral.
               Bureau : chaque visuel prend une largeur proportionnelle à son format, la rangée tient sur la page. */}
@@ -220,7 +250,7 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
           </h2>
           <ul className="space-y-4 text-text-secondary leading-relaxed mb-12">
             {app.commitments.points.map((p) => (
-              <li key={p} className="border-l border-accent pl-5">
+              <li key={p} className="border-l border-border-hover pl-5">
                 {p}
               </li>
             ))}

@@ -9,7 +9,7 @@ const SITE = "https://www.paper34.fr";
 export const metadata: Metadata = {
   title: "Apps iPhone, Apple Watch et Mac conçues par Paper34",
   description:
-    "Je dessine et développe des applications iPhone, Apple Watch et Mac, de la première esquisse à l'App Store. Références : Puppy Drop, JaugeAI, WatchRoad, Ensemble.",
+    "Je dessine et développe des applications iPhone, Apple Watch et Mac, de la première esquisse à l'App Store. Références : Puppy Drop, JaugeAI, WatchRoad, Ensemble, Family Story Saga.",
   alternates: { canonical: `${SITE}/apps` },
   openGraph: {
     title: "Apps conçues par Paper34",
@@ -104,7 +104,7 @@ export default function AppsPage() {
             Références
           </h2>
           <p className="text-text-secondary max-w-2xl mb-14">
-            Quatre apps, quatre univers qui ne se ressemblent pas. Elles sont à moi : c&apos;est
+            Cinq apps, cinq univers qui ne se ressemblent pas. Elles sont à moi : c&apos;est
             la meilleure façon de vous montrer ce que je ferais pour la vôtre.
           </p>
 
@@ -118,7 +118,7 @@ export default function AppsPage() {
               showcase: a.showcase,
               cover: a.cover,
               category: a.category,
-              framed: a.screenshotsLayout === "devices",
+              framed: a.screenshotsLayout === "devices" || a.screenshotsLayout === "scenes",
               watch: a.screenshotShape === "watch",
             }))}
           />

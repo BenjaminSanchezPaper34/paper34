@@ -45,8 +45,9 @@ export type AppInfo = {
   preview?: { src: string; poster: string; width?: number; height?: number };
   screenshots: { src: string; alt: string; width: number; height: number }[];
   /** « phone » : captures iPhone de même format, en grille. « devices » : visuels déjà encadrés
-   * (Mac, iPhone, montre) de formats différents, alignés sur une même hauteur. */
-  screenshotsLayout?: "phone" | "devices";
+   * (Mac, iPhone, montre) de formats différents, alignés sur une même hauteur. « scenes » : jeu à
+   * l'horizontale, le premier visuel (iPhone encadré) en grand, puis des scènes 3:2 sur une rangée. */
+  screenshotsLayout?: "phone" | "devices" | "scenes";
   features: AppSection[];
   /** Encadré de réassurance (familles, données, achats…). */
   commitments: { title: string; points: string[] };
@@ -310,6 +311,63 @@ export const APPS: AppInfo[] = [
         "Aucun serveur, aucun compte, aucun traceur, aucune publicité, aucune demande de note insistante.",
         "La photo passe par le sélecteur d'Apple : l'app n'accède pas à votre photothèque.",
         "Un seul achat pour deux : le Pro de celui qui partage s'applique au compteur partagé.",
+      ],
+    },
+  },
+  {
+    // Adresse « family-fight » : déclarée chez Apple avant le choix du nom, ne pas la changer.
+    // Les héros sont inspirés d'enfants réels : jamais de visage ni de prénom sur le site.
+    slug: "family-fight",
+    name: "Family Story Saga",
+    kind: "Jeu iPhone",
+    tagline: "Quatre cousins contre les Rico, au Grau d'Agde.",
+    intro:
+      "Une bande de Rico en ciré jaune, qui imitent très mal les mouettes, s'est installée sur la jetée. Quatre cousins décident que ça suffit. Un jeu de baston à l'ancienne, en défilement horizontal, sur le front de mer du Grau d'Agde.",
+    platforms: "iPhone",
+    devices: ["iphone"],
+    category: "GameApplication",
+    showcase:
+      "Un vrai lieu devenu décor de jeu : le front de mer du Grau d'Agde, de la promenade au phare, redessiné en dessin animé. Quatre héros, des films entre les combats, et le jeu passe en 16:9 quand on branche l'iPhone à la télé.",
+    cover: { src: "/apps/family-fight/iphone-titre.webp", width: 1600, height: 772 },
+    storeUrl: "https://apps.apple.com/app/id6848548332",
+    price: "Gratuit, sans achat intégré ni publicité. iOS 26 ou plus récent",
+    icon: "/apps/family-fight/icone.webp",
+    ogImage: "/apps/family-fight/partage.png",
+    screenshotsLayout: "scenes",
+    screenshots: [
+      { src: "/apps/family-fight/iphone-titre.webp", alt: "L'écran titre du jeu sur un iPhone tenu à l'horizontale, avec le pavé et les boutons poing, pied, saut et spécial", width: 1600, height: 772 },
+      { src: "/apps/family-fight/scene-1-tacos.webp", alt: "Deux Rico en ciré jaune et masque de mouette avancent sur la promenade, un taco vole vers eux", width: 1200, height: 800 },
+      { src: "/apps/family-fight/scene-2-ricos.webp", alt: "Deux Rico en garde devant la plage du Grau d'Agde", width: 1200, height: 800 },
+      { src: "/apps/family-fight/scene-3-jetee.webp", alt: "Le décor de la jetée du Grau d'Agde, avec son phare", width: 1200, height: 800 },
+    ],
+    features: [
+      {
+        title: "Quatre héros, quatre coups spéciaux",
+        text: "Un chien qui charge, des gants de boxe qui frappent triple, des tacos à lancer, deux chiens qui chassent en duo. Remplis la jauge, puis lâche tout.",
+      },
+      {
+        title: "Le Grau d'Agde en décor",
+        text: "On part de la promenade et on avance jusqu'à la jetée et son phare. Le chef des Rico attend tout au bout.",
+      },
+      {
+        title: "Des films entre les combats",
+        text: "L'histoire se raconte en dessin animé, avant, pendant et après la bagarre.",
+      },
+      {
+        title: "Au doigt ou à la manette",
+        text: "Un pavé et quatre boutons à l'écran, ou une manette Bluetooth Xbox ou PlayStation.",
+      },
+      {
+        title: "Sur la télé du salon",
+        text: "Branche l'iPhone à la télé : l'image passe en 16:9 sur le grand écran.",
+      },
+    ],
+    commitments: {
+      title: "Rien à payer, rien à créer",
+      points: [
+        "Sans publicité, sans achat, sans compte.",
+        "Aucune donnée collectée : tout le jeu est dans l'app, il marche sans connexion.",
+        "De la bagarre de dessin animé, sans une goutte de sang.",
       ],
     },
   },
