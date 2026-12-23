@@ -71,3 +71,9 @@ Règle : une seule couleur — le bleu. Toute la richesse visuelle vient de la l
 
 ---
 *Rétro-formalisé par Claude le 30/08/2026 — à valider par Benjamin.*
+
+## 6. Exception : la scène du Galion (23/12/2026)
+
+En-tête de `/services/menu-digital` (`CarteGalionScene`) : iPhone couché en perspective qui joue la
+vraie carte du client. L'or `#d4a85a` et les deux polices de la carte sont ceux du Galion, limités à
+`.scene-galion`. Pour un autre client, la lumière derrière le téléphone prend la couleur de sa carte.

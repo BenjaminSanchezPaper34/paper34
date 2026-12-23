@@ -1,4 +1,5 @@
 import ServiceLanding from "@/components/services/ServiceLanding";
+import CarteGalionScene from "@/components/web-portfolio/CarteGalionScene";
 import PhoneMockup from "@/components/web-portfolio/PhoneMockup";
 import { WEB_PROJECTS } from "@/lib/web-projects";
 
@@ -17,6 +18,7 @@ export default function MenuDigitalPage() {
       titre="Votre carte,"
       titreAccent="dans la poche de vos clients."
       chapo="Un QR code sur la table, et la carte s'ouvre sur le téléphone : lisible, en plusieurs langues, à jour à la minute près. Pas d'appli à installer, pas de PDF à zoomer."
+      scene={CarteGalionScene}
       demo={
         cartes.length > 0 && (
           <div>

@@ -1,0 +1,374 @@
+/* iPhone couché en perspective qui joue la vraie carte du Galion (CarteGalionScene).
+   Tout est limité à .scene-galion : la palette or et les polices sont celles de la carte
+   du client, elles ne sortent pas de cette scène. */
+@font-face {
+  font-family: "Galion Foco";
+  src: url("/demos/galion/foco.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Galion Rift";
+  font-weight: 700;
+  src: url("/demos/galion/rift-soft.woff2") format("woff2");
+  font-display: swap;
+}
+
+.scene-galion {
+  --g-or: #d4a85a;
+  --g-titre: "Galion Rift", "Impact", sans-serif;
+  /* Taille du téléphone : l'écran fait 390 × 844, tout le reste suit cette échelle. */
+  --s: 1.12;
+  position: relative;
+  overflow: hidden;
+  overflow: clip; /* jamais de défilement interne */
+  background: var(--color-bg-primary);
+}
+/* Lumière chaude derrière le téléphone : sans elle, l'appareil noir se perd sur le fond noir. */
+.scene-galion::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: calc(-430px * var(--s));
+  width: max(124%, 800px);
+  height: calc(1120px * var(--s));
+  transform: translateX(-50%);
+  background: radial-gradient(
+    closest-side,
+    #e2b566 0,
+    #c18c40 34%,
+    #7a5222 58%,
+    rgba(60, 38, 14, 0.5) 78%,
+    transparent 100%
+  );
+}
+@media (max-width: 780px) { .scene-galion { --s: 0.9; } }
+@media (max-width: 640px) { .scene-galion { --s: 0.68; } }
+@media (max-width: 480px) { .scene-galion { --s: 0.56; } }
+@media (max-width: 385px) { .scene-galion { --s: 0.53; } }
+@media (max-width: 340px) { .scene-galion { --s: 0.46; } }
+
+.scene-galion .plateau {
+  position: relative;
+  height: calc(625px * var(--s));
+  perspective: calc(1150px * var(--s));
+  perspective-origin: 50% 30%;
+}
+.scene-galion .telephone {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 414px;
+  height: 868px;
+  margin-left: -207px;
+  padding: 12px;
+  border-radius: 66px;
+  transform-origin: 50% 0;
+  /* scale3d (et non scale) : la profondeur doit rétrécir avec le reste. */
+  transform: scale3d(var(--s), var(--s), var(--s)) translateY(26px) rotateX(43deg);
+  background: #050505;
+  box-shadow: 0 0 0 2px #2b2824, 0 0 0 4px #8d8475, 0 0 0 5px #3a352d;
+}
+.scene-galion .bouton { position: absolute; width: 4px; border-radius: 2px; background: #7d7466; }
+.scene-galion .ecran {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  border-radius: 54px;
+  overflow: hidden;
+  overflow: clip; /* jamais de défilement interne */
+  background: #000;
+}
+.scene-galion .barre {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 40;
+  height: 54px;
+  padding: 2px 32px 0 44px;
+  display: flex;
+  justify-content: space-between;
+  background: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 54px;
+}
+.scene-galion .barre svg { margin-top: 19px; }
+.scene-galion .ile {
+  position: absolute;
+  z-index: 41;
+  top: 12px;
+  left: 50%;
+  width: 120px;
+  height: 35px;
+  margin-left: -60px;
+  border-radius: 20px;
+  background: #000;
+  box-shadow: 0 0 0 1px #17171a;
+}
+.scene-galion .vue { position: absolute; inset: 54px 0 0; overflow: hidden; }
+.scene-galion .doigt {
+  position: absolute;
+  z-index: 50;
+  left: 0;
+  top: 0;
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 0 22px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+}
+
+/* La carte elle-même : styles repris de legalion-sanary.fr */
+.scene-galion .carte {
+  --bg: #000;
+  --fg: #fff;
+  --muted: rgba(255, 255, 255, 0.62);
+  --line: rgba(255, 255, 255, 0.1);
+  --accent: var(--g-or);
+  position: absolute;
+  inset: 0 0 auto;
+  will-change: transform;
+  /* Position de départ, avant même que l'animation soit chargée. */
+  transform: translate3d(0, -92px, 0);
+  font-family: "Galion Foco", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: #fff;
+  text-align: left;
+
+  .hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: calc(20px + 0px) 24px 32px;
+    overflow: hidden;
+  overflow: clip; /* jamais de défilement interne */
+  }
+  .hero__visual {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    margin: 12px 0 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero__boat {
+    width: 78%;
+    max-width: 240px;
+    height: auto;
+    opacity: 0.55;
+    filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.04));
+  }
+  .hero__logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 92%;
+    max-width: 290px;
+    height: auto;
+  }
+  .hero__lang {
+    margin-top: 22px;
+  }
+  .lang-switcher {
+    display: inline-flex;
+    gap: 2px;
+    padding: 4px;
+    border: 1px solid rgba(212, 168, 90, 0.28);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.025);
+  }
+  .lang-switcher__btn {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-family: var(--g-titre);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    transition: background 0.18s ease, color 0.18s ease;
+    min-width: 32px;
+  }
+  .lang-switcher__btn.is-active {
+    background: var(--accent);
+    color: var(--bg);
+  }
+  .corps {
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  .section {
+    padding: 48px 24px;
+    margin: 0 -24px;
+  }
+  .section:nth-of-type(even):not(.section--formula) {
+    background: rgba(255, 255, 255, 0.025);
+  }
+  .section--formula {
+    padding: 56px 24px 32px;
+  }
+  .section-nav {
+    border-bottom: 1px solid var(--line);
+    padding: 10px 0;
+  }
+  .section-nav__list {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0 24px;
+    list-style: none;
+  }
+  .section-nav__item {
+    flex-shrink: 0;
+  }
+  .section-nav__link {
+    display: inline-block;
+    padding: 11px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    font-family: var(--g-titre);
+    font-weight: 700;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .section-nav__link.is-active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--bg);
+  }
+  .section__title {
+    font-family: var(--g-titre);
+    font-weight: 700;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: center;
+    margin: 0 0 28px;
+    line-height: 1;
+  }
+  .item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .item:last-child {
+    border-bottom: none;
+  }
+  .item__name {
+    font-family: var(--g-titre);
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin: 0;
+    line-height: 1.2;
+  }
+  .item__desc {
+    grid-column: 1 / -1;
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+  .item__price {
+    font-family: var(--g-titre);
+    font-weight: 700;
+    font-size: 19px;
+    color: var(--accent);
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+  sup {
+    top: 0;
+    line-height: 1;
+    font-size: 0.65em;
+    vertical-align: 0.25em;
+    margin-left: 1px;
+    font-weight: 700;
+  }
+  .formula {
+    border: 1px solid rgba(212, 168, 90, 0.35);
+    border-radius: 24px;
+    padding: 32px 24px 28px;
+    text-align: center;
+    background: rgba(212, 168, 90, 0.04);
+  }
+  .formula__title {
+    font-family: var(--g-titre);
+    font-weight: 700;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0;
+    line-height: 1;
+  }
+  .formula__note {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .formula__price {
+    font-family: var(--g-titre);
+    font-size: 36px;
+    color: var(--accent);
+    display: block;
+    margin: 22px 0 18px;
+    letter-spacing: 0.02em;
+  }
+  .formula__group {
+    margin: 12px 0;
+  }
+  .formula__starter {
+    font-family: var(--g-titre);
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .formula__choices {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0;
+  }
+  .formula__choices li {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .formula__choices li:first-child::before {
+    content: "+ ";
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .formula__choices li:not(:first-child)::before {
+    content: "ou ";
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.4);
+    margin-right: 2px;
+  }
+
+  .section-nav { position: relative; z-index: 20; background: #000; }
+  .en { display: none; }
+  &.anglais .en { display: block; }
+  &.anglais .fr { display: none; }
+  .en .formula__choices li:not(:first-child)::before { content: "or "; }
+}

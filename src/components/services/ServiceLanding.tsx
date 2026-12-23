@@ -28,6 +28,8 @@ export type ServiceLandingProps = {
   ctaTexte: string;
   /** Démonstration facultative placée sous l'en-tête (ex. une réalisation à essayer). */
   demo?: React.ReactNode;
+  /** Scène facultative qui remplace le fond de l'en-tête (elle reçoit titre, chapô et bouton). */
+  scene?: React.ComponentType<{ children: React.ReactNode }>;
 };
 
 const SITE = "https://www.paper34.fr";
@@ -52,6 +54,23 @@ export default function ServiceLanding(p: ServiceLandingProps) {
     areaServed: ["Agde", "Cap d'Agde", "Marseillan", "Vias", "Bessan", "Sète", "Pézenas", "Béziers", "Hérault"],
   };
 
+  const Scene = p.scene;
+  const entete = (
+    <>
+      <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">{p.eyebrow}</p>
+      <h1 className={`text-[clamp(36px,7vw,72px)] font-bold tracking-[-2px] leading-tight mb-6 ${Scene ? "text-balance" : ""}`}>
+        {p.titre} <span className={Scene ? undefined : "gradient-text"}>{p.titreAccent}</span>
+      </h1>
+      <p className={`text-lg max-w-2xl mx-auto mb-8 ${Scene ? "text-white/80" : "text-text-secondary"}`}>{p.chapo}</p>
+      <Link
+        href="/contact"
+        className="inline-flex rounded-full bg-accent px-8 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-accent-hover hover:shadow-lg hover:shadow-accent-glow hover:scale-[1.02]"
+      >
+        Discuter de mon projet
+      </Link>
+    </>
+  );
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
@@ -65,21 +84,13 @@ export default function ServiceLanding(p: ServiceLandingProps) {
       />
 
       {/* Hero */}
-      <section className="pt-32 pb-12 md:pt-40 md:pb-20 bg-bg-primary overflow-hidden">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8 text-center">
-          <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">{p.eyebrow}</p>
-          <h1 className="text-[clamp(36px,7vw,72px)] font-bold tracking-[-2px] leading-tight mb-6">
-            {p.titre} <span className="gradient-text">{p.titreAccent}</span>
-          </h1>
-          <p className="text-lg text-text-secondary max-w-2xl mx-auto mb-8">{p.chapo}</p>
-          <Link
-            href="/contact"
-            className="inline-flex rounded-full bg-accent px-8 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-accent-hover hover:shadow-lg hover:shadow-accent-glow hover:scale-[1.02]"
-          >
-            Discuter de mon projet
-          </Link>
-        </div>
-      </section>
+      {Scene ? (
+        <Scene>{entete}</Scene>
+      ) : (
+        <section className="pt-32 pb-12 md:pt-40 md:pb-20 bg-bg-primary overflow-hidden">
+          <div className="mx-auto max-w-5xl px-6 lg:px-8 text-center">{entete}</div>
+        </section>
+      )}
 
       {p.demo && (
         <section className="pb-20 md:pb-28 bg-bg-primary">
