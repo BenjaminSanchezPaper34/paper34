@@ -34,7 +34,9 @@ function projectSlug(name) {
 /** Lit name/url depuis web-projects.ts (source unique de vérité). */
 function readProjects() {
   const src = readFileSync("src/lib/web-projects.ts", "utf8");
-  const body = src.slice(src.indexOf("WEB_PROJECTS"), src.indexOf("];"));
+  // La fin se cherche après le début : le type WebProject contient lui aussi « ]; ».
+  const debut = src.indexOf("WEB_PROJECTS");
+  const body = src.slice(debut, src.indexOf("\n];", debut));
   return [...body.matchAll(/name:\s*"([^"]+)",\s*\n\s*url:\s*"([^"]+)"/g)].map(
     (m) => ({ name: m[1], url: m[2] })
   );

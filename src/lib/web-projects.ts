@@ -42,6 +42,12 @@ export const WEB_PROJECTS: WebProject[] = [
     description: "Boulangerie pâtisserie",
   },
   {
+    name: "La Bohème",
+    url: "https://www.laboheme-capdagde.fr",
+    category: "Plage privée",
+    description: "Plage privée au Cap d'Agde",
+  },
+  {
     name: "Espace Ongles",
     url: "https://www.espace-ongles.fr/index.html",
     category: "Beauté",
