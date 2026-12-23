@@ -5,6 +5,8 @@ export type WebProject = {
   description?: string;
   /** Site pensé pour le téléphone (carte digitale, appli web) : affiché dans un téléphone. */
   device?: "phone";
+  /** Montré seulement sur la page Menu digital, pas dans les réalisations de sites. */
+  menuOnly?: boolean;
   /**
    * Petit tuto montré à côté du téléphone, sur ordinateur, quand le site s'ouvre en surimpression.
    * y : hauteur visée (en % de la hauteur de l'écran), x : où la flèche s'arrête, sur l'élément visé
@@ -40,12 +42,6 @@ export const WEB_PROJECTS: WebProject[] = [
     url: "https://www.lesdelicesdefarinette.fr",
     category: "Boulangerie pâtisserie",
     description: "Boulangerie pâtisserie",
-  },
-  {
-    name: "La Bohème",
-    url: "https://www.laboheme-capdagde.fr",
-    category: "Plage privée",
-    description: "Plage privée au Cap d'Agde",
   },
   {
     name: "Espace Ongles",
@@ -126,6 +122,20 @@ export const WEB_PROJECTS: WebProject[] = [
     tour: [
       { label: "Parcourez les catégories", y: 32, x: 4 },
       { label: "Faites défiler la carte", y: 60, x: 5 },
+    ],
+  },
+  {
+    // Référence de carte digitale uniquement (choix de Benjamin, 23/12/2026)
+    name: "La Bohème, la carte",
+    url: "https://www.laboheme-capdagde.fr",
+    category: "Carte digitale",
+    description: "Menu à consulter sur smartphone via QR code, plage privée au Cap d'Agde",
+    device: "phone",
+    menuOnly: true,
+    // Repères mesurés le 23/12/2026 sur la page affichée à 387 x 838
+    tour: [
+      { label: "Ouvrez la carte", y: 53.6, x: 32 },
+      { label: "Parcourez les catégories", y: 80, x: 5 },
     ],
   },
 ];

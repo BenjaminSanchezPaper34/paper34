@@ -39,7 +39,7 @@ const PROCESS_STEPS = [
 const LOCAL_AREAS = [
   {
     city: "Agde et le Cap d'Agde",
-    text: "Le studio est ici. Restaurants, plages privées, loisirs nautiques, salles de sport et commerces du centre : des sites pensés pour la saison, pour les visiteurs qui cherchent depuis la plage sur leur téléphone, et pour la fiche Google qui va avec. La Bohème, plage privée du Cap d'Agde, et Infini Mouv, salle de sport à Agde, sont deux de ces sites.",
+    text: "Le studio est ici. Restaurants, plages privées, loisirs nautiques, salles de sport et commerces du centre : des sites pensés pour la saison, pour les visiteurs qui cherchent depuis la plage sur leur téléphone, et pour la fiche Google qui va avec. Infini Mouv, la salle de sport d'Agde, est un de ces sites.",
   },
   {
     city: "Marseillan",
@@ -68,7 +68,6 @@ const LOCAL_PROJECTS = [
   { name: "Chiringuito", city: "Vias-Plage", url: "https://www.chiringuito-vias.fr" },
   { name: "La Guinguette", city: "Bessan", url: "https://www.guinguette-bessan.fr" },
   { name: "O Soleil", city: "Marseillan", url: "https://www.osoleil-marseillan.fr" },
-  { name: "La Bohème", city: "Cap d'Agde", url: "https://www.laboheme-capdagde.fr" },
   { name: "Infini Mouv", city: "Agde", url: "https://www.infini-mouv.fr" },
   { name: "Les Délices de Farinette", city: "Vias", url: "https://www.lesdelicesdefarinette.fr" },
 ];
@@ -138,7 +137,7 @@ export default function CreationSiteWebPage() {
             </p>
           </div>
 
-          <WebPortfolioGrid projects={[...WEB_PROJECTS]} />
+          <WebPortfolioGrid projects={WEB_PROJECTS.filter((p) => !p.menuOnly)} />
           <p className="mt-10 text-center text-sm text-text-secondary">
             Restaurant ou brasserie ? La carte peut aussi s&apos;ouvrir par QR code : 
             <Link href="/services/menu-digital" className="text-accent hover:underline">

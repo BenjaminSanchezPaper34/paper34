@@ -4,8 +4,9 @@ import PhoneMockup from "@/components/web-portfolio/PhoneMockup";
 import { WEB_PROJECTS } from "@/lib/web-projects";
 
 // Références réelles, essayables dans l'iPhone sur ordinateur : la carte du Galion
-// (Sanary-sur-Mer), celle du Chiringuito (Vias-Plage) et celle d'O Soleil (Marseillan).
-const cartes = ["Le Galion", "Chiringuito, la carte", "O Soleil, la carte"].flatMap((nom) => {
+// (Sanary-sur-Mer), celles du Chiringuito (Vias-Plage), d'O Soleil (Marseillan)
+// et de La Bohème (Cap d'Agde).
+const cartes = ["Le Galion", "Chiringuito, la carte", "O Soleil, la carte", "La Bohème, la carte"].flatMap((nom) => {
   const project = WEB_PROJECTS.find((p) => p.name === nom);
   return project ? [project] : [];
 });
@@ -22,7 +23,7 @@ export default function MenuDigitalPage() {
       demo={
         cartes.length > 0 && (
           <div>
-            <div className="mx-auto grid max-w-4xl gap-12 sm:grid-cols-2 sm:gap-10 lg:grid-cols-3">
+            <div className="mx-auto grid max-w-5xl gap-12 sm:grid-cols-2 sm:gap-10 lg:grid-cols-4 lg:gap-6">
               {cartes.map((project) => (
                 <div key={project.name} className="mx-auto w-full max-w-xs">
                   <PhoneMockup project={project} />
