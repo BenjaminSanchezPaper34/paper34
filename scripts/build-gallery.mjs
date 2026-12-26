@@ -84,8 +84,6 @@ const GALLERIES = [
     date: "2026-12-19",
     src: "partage photos/MEGAKART - VIAS/12-19I12I26-12HEURES",
     cover: 86,
-    // Enfants reconnaissables sur plusieurs photos : hors Google, comme la Course Enfants
-    private: true,
     intro:
       "👋 Tap sur une photo pour la télécharger\n" +
       "❤️ N'hésitez pas à nous mentionner sur vos réseaux ❤️\n\n" +
@@ -240,7 +238,8 @@ async function buildGallery(g) {
     ...(g.ctaTheme ? { ctaTheme: g.ctaTheme } : {}),
     ...(g.intro ? { intro: g.intro } : {}),
     ...(g.cover && photos[g.cover - 1] ? { cover: photos[g.cover - 1].id } : {}),
-    // Hors Google (mariage, mineurs reconnaissables) : noindex + absente du sitemap
+    // Hors Google : noindex + absente du sitemap. Seulement avec unlisted : toutes les
+    // galeries visibles sont indexées (décision de Benjamin, 26/12/2026)
     ...(g.private ? { private: true } : {}),
     // Lien seulement : absente de /galeries et de l'enchaînement
     ...(g.unlisted ? { unlisted: true } : {}),
