@@ -78,20 +78,24 @@ function fileNum(name) {
 // ─── Config des galeries à construire ──────────────────────────────
 const GALLERIES = [
   {
-    slug: "anniversaire-80-ans-e1b398",
-    title: "80 ans",
-    client: "Anniversaire",
-    date: "2026-09-20",
-    src: "/Volumes/NVME/dossier sans titre",
+    slug: "megakart-12-heures",
+    title: "Les 12 Heures",
+    client: "Megakart",
+    date: "2026-12-19",
+    src: "partage photos/MEGAKART - VIAS/12-19I12I26-12HEURES",
+    cover: 86,
+    // Enfants reconnaissables sur plusieurs photos : hors Google, comme la Course Enfants
     private: true,
-    unlisted: true,
-    sort: "name",
     intro:
-      "\u{1F44B} Tap sur une photo pour la t\u00e9l\u00e9charger\n\n" +
-      "\u{1F382} 80 ans \u00b7 20 septembre 2026",
+      "👋 Tap sur une photo pour la télécharger\n" +
+      "❤️ N'hésitez pas à nous mentionner sur vos réseaux ❤️\n\n" +
+      "🏎️ Les 12 Heures · 19 décembre 2026 · Vias-Plage\n" +
+      "🏁 @karting_megakart\n" +
+      "📸 @benjaminsanchez_paper34",
     exclude: [],
   },
   // Galeries pr\u00e9c\u00e9dentes \u2014 d\u00e9j\u00e0 construites et sur R2, NE PAS rebuild :
+  // anniversaire-80-ans-e1b398 (20/09, lien seulement)
   // megakart-100-tours-decembre (06/12) \u00b7 megakart-100-tours (18/10) \u00b7 megakart-course-enfants (11/10) \u00b7 chiringuito-closing (27/09, + @clementgautier.photo) \u00b7 midicapthau-en-mer (02/09) \u00b7 megakart-lorik (28/08) \u00b7 scenes-doc-impromptu (23/08) \u00b7 guinguette-st-laurent (11/08)
   // actah-associes (09/07, cover 5 = A7V-5, + film-cabinet ajout\u00e9 \u00e0 la main)
   // aperol (24/07) \u00b7 reggaeton (11/07, cover 90)
@@ -144,10 +148,14 @@ async function buildGallery(g) {
     return;
   }
 
-  const photos = [];
-  let i = 0;
-  for (const file of files) {
-    i++;
+  // Six photos à la fois ; chaque résultat est rangé à sa place, l'ordre est conservé.
+  const photos = new Array(files.length);
+  let next = 0;
+  const worker = async () => {
+   while (next < files.length) {
+    const idx = next++;
+    const file = files[idx];
+    const i = idx + 1;
     const srcPath = join(g.src, file);
     const ext = extname(file).toLowerCase();
     const stem = file.slice(0, file.length - ext.length);
@@ -201,7 +209,7 @@ async function buildGallery(g) {
       .toFile(thumbPath);
 
     // Chemins bruts (non encodés) — l'encodage URL se fait au rendu.
-    photos.push({
+    photos[idx] = {
       id: stem,
       thumb: `thumb/${thumbName}`,
       display: `display/${displayName}`,
@@ -211,7 +219,7 @@ async function buildGallery(g) {
       height: displayH,
       originalBytes: originalSize,
       originalExt: ext.replace(".", ""),
-    });
+    };
 
     const displaySize = statSync(displayPath).size;
     const thumbSize = statSync(thumbPath).size;
@@ -220,7 +228,9 @@ async function buildGallery(g) {
         displaySize / 1024
       )} Ko (P3) · original ${Math.round(originalSize / 1024)} Ko intact`
     );
-  }
+   }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
 
   const manifest = {
     slug: g.slug,

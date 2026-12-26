@@ -15,7 +15,7 @@ import { readFileSync, writeFileSync, existsSync, rmSync } from "fs";
 import { join } from "path";
 import { requireR2, r2Client, putFile, deletePrefix } from "./r2.mjs";
 
-const SLUGS = ["anniversaire-80-ans-e1b398"];
+const SLUGS = ["megakart-12-heures"];
 
 function ctOf(ext) {
   const e = ext.toLowerCase();
@@ -40,8 +40,11 @@ for (const slug of SLUGS) {
   const deleted = await deletePrefix(client, `galeries/${slug}/`);
   if (deleted) console.log(`   🧹 ${deleted} ancien(s) objet(s) R2 supprimé(s)`);
 
-  for (let i = 0; i < manifest.photos.length; i++) {
-    const p = manifest.photos[i];
+  // Huit photos à la fois
+  let next = 0, done = 0;
+  const worker = async () => {
+   while (next < manifest.photos.length) {
+    const p = manifest.photos[next++];
     const rel = {
       thumb: p._relThumb || p.thumb,
       display: p._relDisplay || p.display,
@@ -63,10 +66,13 @@ for (const slug of SLUGS) {
     p.display = displayUrl;
     p.original = originalUrl;
 
-    if ((i + 1) % 25 === 0 || i + 1 === manifest.photos.length) {
-      console.log(`   ✓ ${i + 1}/${manifest.photos.length}`);
+    done++;
+    if (done % 25 === 0 || done === manifest.photos.length) {
+      console.log(`   ✓ ${done}/${manifest.photos.length}`);
     }
-  }
+   }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
 
   manifest.storage = "r2";
   writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
